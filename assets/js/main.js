@@ -54,6 +54,15 @@
     }
   });
 
+  // Auto-close mobile drawer when resizing up to desktop
+  window.addEventListener(
+    'resize',
+    () => {
+      if (window.innerWidth > 920) closeMobileNav();
+    },
+    { passive: true }
+  );
+
   // Filter Pills (Courses / Testimonials / Gallery)
   document.querySelectorAll('[data-filter-group]').forEach((group) => {
     const targetSelector = group.getAttribute('data-filter-group');
