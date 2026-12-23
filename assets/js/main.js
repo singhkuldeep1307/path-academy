@@ -182,9 +182,9 @@
         name +
         '! Your request (Ref: ' +
         referenceId +
-        ') has been saved. Our counselor will call you shortly on ' +
+        ') has been noted. Our team will contact you shortly on ' +
         phoneInput.value.trim() +
-        '. For urgent queries, call us directly at 98654310.';
+        '. Call/WhatsApp us anytime at +91 83075 31236 or +91 70154 40021.';
 
       if (formType === 'admission') {
         message =
@@ -194,7 +194,7 @@
           referenceId +
           ')' +
           (course ? ' — ' + course : '') +
-          '. Our admissions desk will confirm your scholarship & demo slot via call. Helpline: 98654310.';
+          '. Our admissions desk will confirm your demo class slot via call/WhatsApp. Helpline: +91 83075 31236 / +91 70154 40021.';
       } else if (formType === 'demo') {
         message =
           'Free Demo Class requested for ' +
@@ -203,7 +203,7 @@
           referenceId +
           ')' +
           (course ? ' in ' + course : '') +
-          '. We will reach out shortly to schedule your batch. Helpline: 98654310.';
+          '. We will reach out shortly to schedule your batch. Call/WhatsApp: +91 83075 31236 / +91 70154 40021.';
       }
 
       showFeedback('success', message);
