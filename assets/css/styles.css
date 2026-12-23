@@ -623,66 +623,44 @@ ul, ol {
   overflow: hidden;
   box-shadow: var(--shadow-lg);
   border: 6px solid var(--surface);
-  background-color: var(--parchment);
+  background-color: #0e2e49;
 }
 
 .hero-image-card img {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: center;
+  aspect-ratio: auto;
+  display: block;
+}
+
+.hero-media-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
 }
 
 .hero-float-card {
-  position: absolute;
-  bottom: -20px;
-  left: -20px;
+  position: static;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 0.95rem 1.15rem;
-  box-shadow: var(--shadow-md);
+  padding: 0.78rem 1.05rem;
+  box-shadow: var(--shadow-sm);
   display: flex;
   align-items: center;
-  gap: 0.85rem;
-  max-width: 265px;
-}
-
-.float-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background-color: var(--teal-50);
-  color: var(--teal-700);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.float-value {
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--navy-900);
-  line-height: 1.1;
-}
-
-.float-label {
-  font-size: 0.8rem;
-  color: var(--ink-500);
-  font-weight: 600;
+  gap: 0.75rem;
 }
 
 .hero-badge-top {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  background-color: rgba(16, 42, 67, 0.92);
+  position: static;
+  background-color: var(--navy-900);
   color: #ffffff;
   padding: 0.55rem 0.95rem;
   border-radius: var(--radius-pill);
   font-size: 0.8rem;
   font-weight: 700;
-  backdrop-filter: blur(8px);
 }
 
 /* ==========================================================================
